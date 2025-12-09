@@ -6,6 +6,18 @@ modified the newest version of the lm-eval-harness, after downloading the newest
 
 Add the **leaderboard_short** folder to lm-evaluation-harness/lm_eval/tasks/.
 
+## Installation
+
+Recommended python version is 3.9 or 3.10
+
+### Huggingface
+
+Get an account on huggingface and request access to llama: https://huggingface.co/meta-llama/Llama-3.1-8B
+
+Install the [huggingface CLI](https://huggingface.co/docs/huggingface_hub/main/en/guides/cli).
+
+Generate a huggingface access token and login
+
 ## deployment
 
 The pruning & evaluation scripts are in scripts.txt and scripts_llama2.txt
