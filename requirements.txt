@@ -7,13 +7,17 @@ accelerate>=0.20.0
 datasets>=2.10.0
 
 # Scientific Computing
-numpy>=1.21.0
+numpy>=1.21.0,<=1.26.4
 scipy>=1.9.0
 scikit-learn>=1.1.0
 scikit-learn-extra>=0.2.0
 
 # Model Evaluation
-lm-eval-harness>=0.4.0
+lm-eval>=0.4.0
 
 # Utilities
 tqdm>=4.64.0
+
+# Added by Merritt
+matplotlib
+wandb
