@@ -90,6 +90,8 @@ CUDA_VISIBLE_DEVICES=3 nohup python -u main.py \
 --nsamples 8 \
 --target_var 50 > logs/llama_3.1_8b/merge_act/th0.25_v50.txt &
 
+mkdir -p logs/llama_3.1_8b/merge_weights
+touch logs/llama_3.1_8b/merge_weights/3.txt
 
 # ---- PCA mering on weight space 
 CUDA_VISIBLE_DEVICES=3 nohup python -u main.py \

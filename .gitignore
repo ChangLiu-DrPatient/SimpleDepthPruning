@@ -37,6 +37,7 @@ Thumbs.db
 
 # Logs
 *.log
+logs/
 
 # Model files (if they're large)
 *.bin
