@@ -26,7 +26,7 @@ wheels/
 .env.*.local
 
 # IDE
-.vscode/
+.vscode
 .idea/
 *.swp
 *.swo
@@ -37,12 +37,14 @@ Thumbs.db
 
 # Logs
 *.log
+logs/
 
 # Model files (if they're large)
 *.bin
 *.safetensors
 models/
 checkpoints/
+llm_weights/
 
 # Temporary files
 *.tmp
